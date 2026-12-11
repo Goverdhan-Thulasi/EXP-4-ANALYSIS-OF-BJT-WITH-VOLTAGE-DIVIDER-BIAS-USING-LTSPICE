@@ -34,3 +34,10 @@ Base current	IB
 Collector current	IC	
 Current gain	β = IC / IB	
 Result: Thus, the BJT with voltage divider bias was designed using LTspice and the output was simulated and observed.
+
+
+## Simulation output
+
+### Voltage-divider bias output
+
+![BJT voltage-divider bias transient output from LTspice](results/bjt-voltage-divider-bias.png)
